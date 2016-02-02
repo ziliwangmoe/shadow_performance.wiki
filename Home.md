@@ -23,3 +23,7 @@ The impact of branching is related to localization. I find that if I keep the he
 Also, I find that using float is slightly more efficient than using int. This difference is more obvious when size of intensive computational area is large and iteration is less, compare to the opposite configuration in the same FPS.
 
 Finally, I find there is no difference between using inline code or function call.
+
+![](https://raw.githubusercontent.com/ziliwangmoe/shadow_performance/master/shadow.png)
+![](https://raw.githubusercontent.com/ziliwangmoe/shadow_performance/master/depth.png)
+![](https://raw.githubusercontent.com/ziliwangmoe/shadow_performance/master/perform.png)
