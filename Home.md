@@ -20,6 +20,8 @@ Using UI, choose the shader to view:
 
 The impact of branching is related to localization. I find that if I keep the height of intensive computational area minimum and change the width of the area, the FPS doesn’t change very much.  if I keep the width of intensive computational area minimum and change the height of the area, the FPS changes a lot. This maybe caused by that the synchronization of execution only happens in a warp or in a block. Maybe all pixels in a row are likely to be in a block. So, since there is just one pixel need to go through the iteration, all other pixels have to wait it.
 
+I also show the time spending on every frame. Because FPS is not linear to efficiency (reciprocal relation to efficiency), but time per frame is linear. After investigation, I find that time per frame is almost linear to the amount of computation. This means that if the computation is heavy enough, we can ignore the overhead brought by the branching.
+
 Also, I find that using float is slightly more efficient than using int. This difference is more obvious when size of intensive computational area is large and iteration is less, compare to the opposite configuration in the same FPS.
 
 Finally, I find there is no difference between using inline code or function call.
